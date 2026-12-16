@@ -177,6 +177,32 @@
       "description": "Automated deployment orchestration with rollback, blue-green, and canary deployment strategies",
       "version": "1.0.0",
       "keywords": ["deployment", "automation", "rollback", "blue-green", "canary", "orchestration"]
+    },
+    {
+      "name": "levelrail",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/glincker/levelrail.git",
+        "path": "skills",
+        "ref": "main"
+      },
+      "description": "Deploy, diagnose and configure apps on Levelrail, the self-hosted deploy platform, with its official skills and MCP server (read-only by default)",
+      "keywords": ["levelrail", "self-hosted", "deployment", "devops", "mcp", "cli"],
+      "homepage": "https://levelrail.com",
+      "repository": "https://github.com/glincker/levelrail",
+      "license": "Apache-2.0",
+      "strict": false,
+      "skills": ["./levelrail", "./levelrail-deploy", "./levelrail-diagnose", "./levelrail-config"],
+      "mcpServers": {
+        "levelrail": {
+          "command": "npx",
+          "args": ["-y", "levelrail-mcp", "--mode", "read-only"],
+          "env": {
+            "APP_API_URL": "${APP_API_URL:-}",
+            "APP_API_TOKEN": "${APP_API_TOKEN:-}"
+          }
+        }
+      }
     }
   ]
 }
