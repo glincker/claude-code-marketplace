@@ -1,0 +1,19 @@
+{
+  "name": "health-vietnam",
+  "description": "Connect to Health Vietnam Remote MCP (41 WHO Asia-Pacific clinical & nutrition calculators, ICD-10/WHO ATC hubs, 8-language medical guides, and Vietnam healthcare career/salary tools)",
+  "version": "1.0.0",
+  "author": "Health Vietnam",
+  "license": "Apache-2.0",
+  "keywords": [
+    "health",
+    "medical",
+    "nutrition",
+    "clinical-calculators",
+    "mcp",
+    "vietnam",
+    "healthcare"
+  ],
+  "skills": [
+    "./SKILL.md"
+  ]
+}
