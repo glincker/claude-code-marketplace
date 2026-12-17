@@ -87,6 +87,7 @@ Skills for connecting external apps, APIs, and managed integration platforms.
 
 **Featured Skills:**
 - [aident-skill](integrations/aident-skill/SKILL.md) - Connect agents to Aident Loadout integrations, Vault, MCP, CLI, and audit history
+- [health-vietnam](integrations/health-vietnam/SKILL.md) - Query 8-language medical guides, 41 WHO Asia-Pacific clinical calculators, and healthcare career tools via zero-auth Remote MCP
 
 ## Contributing a Skill
 
