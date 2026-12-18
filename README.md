@@ -219,6 +219,17 @@ Natural language interface to 100+ popular APIs.
 
 **Unique value**: Handles authentication (OAuth, JWT), generates integration code.
 
+### Levelrail
+**Source**: [`glincker/levelrail`](https://github.com/glincker/levelrail/tree/main/skills), fetched from its `main` branch
+
+[Levelrail](https://levelrail.com) is a self-hosted deploy platform. This plugin adds its skills (setup, deploy, diagnose, config) and its MCP server, started with `npx -y levelrail-mcp` in read-only mode.
+
+```bash
+/plugin install levelrail@glincker-marketplace
+```
+
+Install the CLI first ([instructions](https://docs.levelrail.com/install-the-cli)) and sign in with `levelrail-cli auth login --device`, or set `APP_API_URL` and `APP_API_TOKEN`. The MCP server needs Node.js. More at [docs.levelrail.com](https://docs.levelrail.com).
+
 ### Essential Skills
 
 - **README Generator** (`skills/documentation/readme-generator/`): Analyze project structure and generate comprehensive documentation
