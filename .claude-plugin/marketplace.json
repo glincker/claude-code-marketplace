@@ -222,7 +222,7 @@
         "pull-requests",
         "integrations"
       ],
-      "homepage": "https://getrush.ai/docs/concepts/mcp-server/",
+      "homepage": "https://getrush.ai/docs/concepts/mcp-server/?utm_source=glincker-marketplace",
       "repository": "https://github.com/phnx-labs/rush-mcp",
       "license": "MIT"
     }
