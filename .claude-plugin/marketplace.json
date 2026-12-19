@@ -203,6 +203,28 @@
           }
         }
       }
+    },
+    {
+      "name": "rush-cloud",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/phnx-labs/rush-mcp.git",
+        "path": "plugins/rush-cloud",
+        "sha": "931dba4c3916e3294992c78670a6b5dc006fb67a"
+      },
+      "description": "Hand a task to a Rush cloud agent and get back a pull request, a report, files or an answer, with a record of what it did. Connects the hosted Rush MCP server (https://api.phoenix.so/mcp, Streamable HTTP, OAuth sign-in or a Rush API key) and adds six skills: get started, hand off a task, fix a bug, review a PR, run tasks in parallel, and save a reusable agent. Needs a Rush account (free $1 of usage to start).",
+      "version": "1.2.7",
+      "keywords": [
+        "rush",
+        "cloud-agents",
+        "mcp",
+        "code-review",
+        "pull-requests",
+        "integrations"
+      ],
+      "homepage": "https://getrush.ai/docs/concepts/mcp-server/",
+      "repository": "https://github.com/phnx-labs/rush-mcp",
+      "license": "MIT"
     }
   ]
 }

@@ -87,6 +87,7 @@ Skills for connecting external apps, APIs, and managed integration platforms.
 
 **Featured Skills:**
 - [aident-skill](integrations/aident-skill/SKILL.md) - Connect agents to Aident Loadout integrations, Vault, MCP, CLI, and audit history
+- [rush-cloud](https://github.com/phnx-labs/rush-mcp/tree/main/plugins/rush-cloud) - Hand a task to a Rush cloud agent through its hosted MCP server and get back a pull request, report, files or an answer
 
 ## Contributing a Skill
 
