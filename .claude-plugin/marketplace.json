@@ -203,6 +203,20 @@
           }
         }
       }
+    },
+    {
+      "name": "taskade",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/taskade/skills.git",
+        "path": "plugins/taskade",
+        "ref": "main"
+      },
+      "description": "Build, check and fix Taskade Genesis apps, AI agents and automations in a Taskade workspace, with the official skills and the hosted Taskade MCP server (OAuth sign-in)",
+      "keywords": ["taskade", "app-builder", "ai-agents", "automation", "project-management", "mcp"],
+      "homepage": "https://www.taskade.com",
+      "repository": "https://github.com/taskade/skills",
+      "license": "MIT"
     }
   ]
 }
