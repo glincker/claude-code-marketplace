@@ -87,6 +87,7 @@ Skills for connecting external apps, APIs, and managed integration platforms.
 
 **Featured Skills:**
 - [aident-skill](integrations/aident-skill/SKILL.md) - Connect agents to Aident Loadout integrations, Vault, MCP, CLI, and audit history
+- [taskade](https://github.com/taskade/skills/tree/main/plugins/taskade) - Build, check and fix Taskade Genesis apps, AI agents and automations in a Taskade workspace through the hosted Taskade MCP server
 
 ## Contributing a Skill
 
