@@ -217,6 +217,19 @@
       "homepage": "https://www.taskade.com",
       "repository": "https://github.com/taskade/skills",
       "license": "MIT"
+    },
+    {
+      "name": "magic-hour",
+      "source": {
+        "source": "github",
+        "repo": "magichourhq/skills",
+        "ref": "main"
+      },
+      "description": "Create and edit AI video, images, speech and music with Magic Hour's official skills. Works with the hosted Magic Hour MCP server or the mh CLI, set up separately",
+      "keywords": ["magic-hour", "video-generation", "image-generation", "face-swap", "lip-sync", "mcp"],
+      "homepage": "https://magichour.ai/mcp",
+      "repository": "https://github.com/magichourhq/skills",
+      "license": "MIT"
     }
   ]
 }
